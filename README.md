@@ -5,7 +5,7 @@
 - 🐍 I build Python tools for text analysis and interactive data visualization.
 - 🧪 I experiment with NLP, clustering, and model evaluation.
 - 🎯 I’m exploring opportunities in data analytics and machine learning.
-- 📫 Get in touch — [Telegram @NonQrt](https://t.me/NonQrt) · [Email](mailto:s9532771225@gmail.com)
+- 📫 Get in touch — [@NonQrt](https://t.me/NonQrt) · [Email](mailto:s9532771225@gmail.com)
 
 <h2 align="center">💻 Tech Stack</h2>
 
