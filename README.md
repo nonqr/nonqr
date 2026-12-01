@@ -1,18 +1,16 @@
-<h1 align="center">Станислав</h1>
-<p align="center"><strong>Аналитика данных · Прикладное машинное обучение</strong></p>
-<p align="center">Python, анализ текстов и интерактивная визуализация</p>
+<h1 align="center">
+  <img src="./profile-banner.gif" width="1080" alt="Hi, I'm Stanislav. Data Analytics and Machine Learning.">
+</h1>
+
+<p align="center">Python, text analysis, and interactive visualization.</p>
 <p align="center">
   <a href="https://t.me/NonQrt">💬 Telegram · @NonQrt</a>
   &nbsp;·&nbsp;
   <a href="mailto:s9532771225@gmail.com">✉️ s9532771225@gmail.com</a>
 </p>
 
-<p align="center">
-  <img src="./data-motion.gif" width="640" alt="Анимация трёх кластеров на диаграмме рассеяния">
-</p>
+## Tools
 
-## Инструменты
-
-- **Данные** — Python, pandas, Jupyter.
-- **Модели и оценка** — scikit-learn, PyTorch, Sentence Transformers.
-- **Визуализация** — Plotly, Streamlit.
+- **Data** — Python, pandas, Jupyter.
+- **Modeling and evaluation** — scikit-learn, PyTorch, Sentence Transformers.
+- **Visualization** — Plotly, Streamlit.
